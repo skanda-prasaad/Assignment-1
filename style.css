@@ -3,7 +3,7 @@
   --card-bg: #171717;
   --text-primary: #ffffff;
   --text-secondary: #a3a3a3;
-  --accent: #6366f1; /* Indigo Neon */
+  --accent: #6366f1;
   --accent-glow: rgba(99, 102, 241, 0.4);
   --border: #333333;
 }
@@ -21,12 +21,11 @@ body {
   color: var(--text-primary);
   font-family: "Space Grotesk", sans-serif;
   min-height: 100vh;
-  padding-top: 80px; /* Space for Navbar */
+  padding-top: 80px;
   padding-bottom: 40px;
   display: block;
 }
 
-/* --- NAVBAR (Fixed Logo & Links) --- */
 .navbar {
   position: fixed;
   top: 0;
@@ -42,13 +41,12 @@ body {
   border-bottom: 1px solid #333;
 }
 
-/* UNIQUE LOGO STYLE */
 .nav-logo {
   font-weight: 800;
   font-size: 1.4rem;
   color: var(--text-primary);
   letter-spacing: -1px;
-  font-family: monospace; /* Coding font */
+  font-family: monospace;
 }
 .logo-accent {
   color: var(--accent);
@@ -70,7 +68,6 @@ body {
   color: var(--accent);
 }
 
-/* --- CONTAINERS --- */
 .bento-container,
 .resume-container,
 .specs-container {
@@ -92,7 +89,6 @@ body {
   gap: 1.5rem;
 }
 
-/* --- CARD STYLES --- */
 .card {
   background: var(--card-bg);
   border: 1px solid var(--border);
@@ -110,7 +106,6 @@ body {
   transform: translateY(-4px);
 }
 
-/* --- HOME PAGE --- */
 .profile-card {
   grid-column: span 2;
   grid-row: span 2;
@@ -147,6 +142,7 @@ body {
   line-height: 1.1;
   margin-bottom: 0.5rem;
   background: linear-gradient(to right, #fff, #999);
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -189,7 +185,6 @@ body {
   transform: scale(1.05);
 }
 
-/* Stack & Social */
 .stack-card {
   grid-column: span 1;
   grid-row: span 2;
@@ -256,7 +251,6 @@ body {
   margin-top: 1rem;
 }
 
-/* Projects */
 .project-card {
   grid-column: span 1;
   min-height: 220px;
@@ -313,12 +307,10 @@ body {
   font-family: monospace;
 }
 
-/* --- STATS CARD FIX --- */
-/* This ensures the numbers are side-by-side, NOT stacked */
 .stats-card {
   grid-column: span 4;
   display: flex;
-  flex-direction: row; /* Force horizontal alignment */
+  flex-direction: row;
   justify-content: space-around;
   align-items: center;
   padding: 1.5rem;
@@ -341,7 +333,6 @@ body {
   letter-spacing: 1px;
 }
 
-/* --- RESUME & BIODATA --- */
 .spec-row {
   display: flex;
   justify-content: space-between;
@@ -397,7 +388,6 @@ body {
   transform: translateX(5px);
 }
 
-/* Resume Tables */
 .resume-header {
   text-align: center;
 }
@@ -492,7 +482,6 @@ body {
   font-family: monospace;
 }
 
-/* --- RESPONSIVE FIXES --- */
 @media (max-width: 900px) {
   .bento-container {
     grid-template-columns: 1fr;
@@ -508,7 +497,6 @@ body {
     grid-column: span 1;
     grid-row: auto;
   }
-  /* Stats still row on mobile, just squished */
   .stats-card {
     flex-direction: row;
     justify-content: space-between;
