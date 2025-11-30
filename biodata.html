@@ -1,0 +1,178 @@
+s<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Specs | Skanda Prasad D</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      .specs-container {
+        max-width: 800px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+        width: 100%;
+      }
+      .nav-back {
+        color: var(--text-secondary);
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 600;
+        transition: color 0.2s;
+      }
+      .nav-back:hover {
+        color: var(--accent);
+      }
+
+      .spec-row {
+        display: flex;
+        justify-content: space-between;
+        padding: 12px 0;
+        border-bottom: 1px solid #333;
+      }
+      .spec-row:last-child {
+        border-bottom: none;
+      }
+      .spec-label {
+        color: var(--text-secondary);
+        font-weight: 500;
+      }
+      .spec-value {
+        color: var(--text-primary);
+        font-weight: 600;
+        text-align: right;
+      }
+
+      .section-header {
+        color: var(--accent);
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-size: 0.85rem;
+        margin-bottom: 1rem;
+        margin-top: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+    <div class="nav-logo">&lt; SKANDA <span class="logo-accent">/&gt;</span></div>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-Data</a>
+    </div>
+</nav>
+    <div class="specs-container">
+      <a href="index.html" class="nav-back">
+        <i class="fa-solid fa-arrow-left"></i> Return to Dashboard
+      </a>
+
+      <div class="card">
+        <h1><i class="fa-solid fa-fingerprint"></i> Developer Dossier</h1>
+        <p style="color: var(--text-secondary)">
+          Personal Details & System Configuration
+        </p>
+      </div>
+
+      <div class="card">
+        <h3 class="section-header">Identity</h3>
+        <div class="spec-row">
+          <span class="spec-label">Full Name</span>
+          <span class="spec-value">Skanda Prasad D</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Location</span>
+          <span class="spec-value">Mangaluru, India</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Email</span>
+          <span class="spec-value">skandaprasad595@gmail.com</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Contact</span>
+          <span class="spec-value">+91 8088551797</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-label">Languages</span>
+          <span class="spec-value">English, Kannada, Hindi</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 class="section-header">Education Log</h3>
+
+        <div class="spec-row">
+          <span class="spec-label">B.E. Computer Science</span>
+          <span class="spec-value" style="color: var(--accent)">9.0 CGPA</span>
+        </div>
+        <div
+          style="
+            font-size: 0.85rem;
+            color: #666;
+            text-align: right;
+            margin-bottom: 10px;
+          "
+        >
+          Canara Engineering College (2023-2027)
+        </div>
+
+        <div class="spec-row">
+          <span class="spec-label">Pre-University (PCMB)</span>
+          <span class="spec-value">92%</span>
+        </div>
+        <div
+          style="
+            font-size: 0.85rem;
+            color: #666;
+            text-align: right;
+            margin-bottom: 10px;
+          "
+        >
+          St. Raymond's PU College (2021-2023)
+        </div>
+
+        <div class="spec-row">
+          <span class="spec-label">Class X (CBSE)</span>
+          <span class="spec-value">92%</span>
+        </div>
+        <div style="font-size: 0.85rem; color: #666; text-align: right">
+          Sri Devaraj Urs Int. School (2021)
+        </div>
+      </div>
+
+      <div class="card">
+    <h3 class="section-header">Certified Modules</h3>
+    <div class="cert-grid">
+        <div class="cert-item">
+            <i class="fa-solid fa-database"></i>
+            <span>MongoDB University (Database Mgmt)</span>
+        </div>
+        <div class="cert-item">
+            <i class="fa-brands fa-python"></i>
+            <span>Infosys Springboard (Python)</span>
+        </div>
+        <div class="cert-item">
+            <i class="fa-solid fa-brain"></i>
+            <span>Data Unleashed (AI/ML @ NITK)</span>
+        </div>
+        <div class="cert-item">
+            <i class="fa-solid fa-cloud"></i>
+            <span>Google Cloud Community Days</span>
+        </div>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
